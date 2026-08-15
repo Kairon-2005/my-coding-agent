@@ -1,0 +1,6 @@
+pydantic-ai
+openai
+mcp
+prompt-toolkit
+questionary
+rich
